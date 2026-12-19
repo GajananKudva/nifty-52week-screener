@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-18T20:44:59.575679+00:00",
-  "generated_at_ist": "19 Dec 2026 · 02:14 IST",
-  "duration_seconds": 213.0,
+  "generated_at_utc": "2026-12-19T00:05:30.842158+00:00",
+  "generated_at_ist": "19 Dec 2026 · 05:35 IST",
+  "duration_seconds": 213.9,
   "universe_size": 2658,
   "params": {
     "high_low_window": 252,
@@ -202,7 +202,7 @@
       "industry": "Chemicals",
       "current_price": 11959.0,
       "week_52_high": 11959.0,
-      "week_52_low": 5428.52,
+      "week_52_low": 5428.51,
       "pct_from_high": 0.0,
       "pct_from_low": 114.22,
       "volume_surge": 0.67,
