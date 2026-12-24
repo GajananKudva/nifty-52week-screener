@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-23T21:51:01.917751+00:00",
-  "generated_at_ist": "24 Dec 2026 · 03:21 IST",
-  "duration_seconds": 264.7,
+  "generated_at_utc": "2026-12-24T02:14:33.065415+00:00",
+  "generated_at_ist": "24 Dec 2026 · 07:44 IST",
+  "duration_seconds": 313.7,
   "universe_size": 2663,
   "params": {
     "high_low_window": 252,
@@ -3551,7 +3551,7 @@
       "vol_confirmed": true,
       "avg_vol_20d": 918947,
       "current_vol": 1165006,
-      "pe_ratio": 38.3,
+      "pe_ratio": 37.54,
       "forward_pe": 13.18,
       "beta": 0.15,
       "intrinsic_value": 101.52,
